@@ -1,0 +1,8 @@
+<api xmlns="http://ws.apache.org/ns/synapse" name="Study" context="/study">
+ <resource methods="GET" uri-template="/ping">
+  <inSequence>
+   <payloadFactory media-type="json"><format>{"status":"ready","service":"study"}</format><args/></payloadFactory>
+   <respond/>
+  </inSequence>
+ </resource>
+</api>
